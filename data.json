@@ -1,0 +1,704 @@
+{
+  "meta": {
+    "fund": "USGRWTH",
+    "fund_name": "Lunate S&P US Shariah Growth ETF – Accumulating",
+    "exchange": "ADX",
+    "isin": "AEC01080C228",
+    "currency": "AED",
+    "base_currency": "USD",
+    "inception_date": "2022-06-30",
+    "holdings_as_of": "2026-12-18",
+    "holdings_source": "Lunate official ETF holdings page",
+    "history_source": "السجل المحلي مع استكمال آخر الجلسات من مصادر ADX / MarketScreener عند توفرها",
+    "last_price": 8.49,
+    "last_price_date": "2026-12-24",
+    "last_price_change_pct": 1.07,
+    "last_price_currency": "AED",
+    "updated_at": "2026-12-25T07:05:00Z",
+    "last_attempt_at": "2026-12-25T12:53:58Z",
+    "update_status": "live-partial",
+    "update_message": "تحديث جزئي: تعذر التحقق من أوزان Lunate الكاملة؛ احتُفظ بالأوزان المحفوظة؛ لم يصل مصدر إلى 20 جلسة تاريخية جديدة؛ أضيفت الأسعار الحديثة كمكمل فقط إن توفرت.",
+    "holdings_count": 30,
+    "cash_included": true,
+    "weights_sum": 99.96,
+    "data_quality": "cached-holdings-retained",
+    "history_points": 52,
+    "history_start_date": "2026-10-12",
+    "history_end_date": "2026-12-24",
+    "history_quality": "cached-history-only",
+    "history_inception_coverage": false,
+    "history_reaches_inception": false,
+    "holdings_verified_at": "2026-12-25T07:05:00Z",
+    "last_price_source": "MarketScreener delayed ADX quote · quote page last session 24 Dec 2026",
+    "last_price_verified_at": "2026-12-25T07:05:00Z",
+    "last_verified_at": "2026-12-25T07:05:00Z",
+    "content_updated_at": "2026-12-25T07:05:00Z",
+    "last_market_data_note": "آخر إغلاق منشور أمكن التحقق منه هو جلسة 24 ديسمبر 2026 بسعر 8.490 AED وبتغير +1.07%. تاريخ 25 ديسمبر هو تاريخ تحقق من المصادر وليس تاريخ تداول. أحدث لقطة أوزان رسمية من Lunate بتاريخ 18 ديسمبر 2026.",
+    "last_checked_at": "2026-12-25T12:53:58Z",
+    "verification_sources": {
+      "holdings": "https://etfs.lunate.com/en/etf-detail/USGRWTH?section=holdings",
+      "quote": "https://www.marketscreener.com/quote/etf/LUNATE-S-P-US-SHARIAH-GRO-167331036/quotes/",
+      "verified_at": "2026-12-25T07:05:00Z"
+    },
+    "display_currency": "USD",
+    "aed_per_usd": 3.6725,
+    "fx_rate_date": "2026-12-24",
+    "fx_rate_source": "Central Bank of the UAE · USD per AED reference (1 USD = 3.6725 AED)",
+    "display_currency_note": "Displayed ETF prices are USD equivalents converted from ADX AED-traded quotes. Actual ADX execution currency remains AED."
+  },
+  "holdings": [
+    {
+      "ticker": "AAPL",
+      "name": "Apple Inc.",
+      "short_name": "Apple",
+      "weight": 15.35,
+      "sector": "Technology",
+      "yahoo": "https://finance.yahoo.com/quote/AAPL/",
+      "tradingview": "https://www.tradingview.com/symbols/NASDAQ-AAPL/",
+      "brand_color": "#1A1E21",
+      "logo": "logos/AAPL.svg",
+      "logo_source": "TradingView S&P 500 components",
+      "description": "تصمم وتبيع الأجهزة الإلكترونية الشخصية وأنظمة التشغيل والخدمات الرقمية."
+    },
+    {
+      "ticker": "NVDA",
+      "name": "NVIDIA Corporation",
+      "short_name": "NVIDIA",
+      "weight": 10.65,
+      "sector": "Semiconductors",
+      "yahoo": "https://finance.yahoo.com/quote/NVDA/",
+      "tradingview": "https://www.tradingview.com/symbols/NASDAQ-NVDA/",
+      "brand_color": "#76B900",
+      "logo": "logos/NVDA.svg",
+      "logo_source": "TradingView S&P 500 components",
+      "description": "تطور معالجات الرسوميات والرقائق ومنصات الحوسبة المتسارعة والذكاء الاصطناعي."
+    },
+    {
+      "ticker": "MSFT",
+      "name": "Microsoft Corporation",
+      "short_name": "Microsoft",
+      "weight": 10.44,
+      "sector": "Technology",
+      "yahoo": "https://finance.yahoo.com/quote/MSFT/",
+      "tradingview": "https://www.tradingview.com/symbols/NASDAQ-MSFT/",
+      "brand_color": "#F0F3FA",
+      "logo": "logos/MSFT.svg",
+      "logo_source": "TradingView S&P 500 components",
+      "description": "تقدم البرمجيات والحوسبة السحابية وأدوات الإنتاجية والخدمات الرقمية."
+    },
+    {
+      "ticker": "AMZN",
+      "name": "Amazon.com, Inc.",
+      "short_name": "Amazon",
+      "weight": 8.08,
+      "sector": "Consumer Discretionary",
+      "yahoo": "https://finance.yahoo.com/quote/AMZN/",
+      "tradingview": "https://www.tradingview.com/symbols/NASDAQ-AMZN/",
+      "brand_color": "#FE5300",
+      "logo": "logos/AMZN.svg",
+      "logo_source": "TradingView S&P 500 components",
+      "description": "تعمل في التجارة الإلكترونية والحوسبة السحابية والخدمات الرقمية."
+    },
+    {
+      "ticker": "AVGO",
+      "name": "Broadcom Inc.",
+      "short_name": "Broadcom",
+      "weight": 5.78,
+      "sector": "Semiconductors",
+      "yahoo": "https://finance.yahoo.com/quote/AVGO/",
+      "tradingview": "https://www.tradingview.com/symbols/NASDAQ-AVGO/",
+      "brand_color": "#CC092F",
+      "logo": "logos/AVGO.svg",
+      "logo_source": "TradingView S&P 500 components",
+      "description": "تصمم أشباه الموصلات وبرمجيات البنية التحتية."
+    },
+    {
+      "ticker": "GOOGL",
+      "name": "Alphabet Inc. — Class A",
+      "short_name": "Alphabet A",
+      "weight": 5.14,
+      "sector": "Communication Services",
+      "yahoo": "https://finance.yahoo.com/quote/GOOGL/",
+      "tradingview": "https://www.tradingview.com/symbols/NASDAQ-GOOGL/",
+      "brand_color": "#F71603",
+      "logo": "logos/GOOGL.svg",
+      "logo_source": "TradingView S&P 500 components",
+      "description": "شركة تكنولوجيا تشمل البحث والإعلانات الرقمية والحوسبة السحابية."
+    },
+    {
+      "ticker": "META",
+      "name": "Meta Platforms, Inc.",
+      "short_name": "Meta",
+      "weight": 4.86,
+      "sector": "Communication Services",
+      "yahoo": "https://finance.yahoo.com/quote/META/",
+      "tradingview": "https://www.tradingview.com/symbols/NASDAQ-META/",
+      "brand_color": "#F0F3FA",
+      "logo": "logos/META.svg",
+      "logo_source": "TradingView S&P 500 components",
+      "description": "تطور منصات التواصل الاجتماعي والإعلانات الرقمية وتقنيات الواقع الافتراضي."
+    },
+    {
+      "ticker": "GOOG",
+      "name": "Alphabet Inc. — Class C",
+      "short_name": "Alphabet C",
+      "weight": 4.11,
+      "sector": "Communication Services",
+      "yahoo": "https://finance.yahoo.com/quote/GOOG/",
+      "tradingview": "https://www.tradingview.com/symbols/NASDAQ-GOOG/",
+      "brand_color": "#F71603",
+      "logo": "logos/GOOG.svg",
+      "logo_source": "TradingView S&P 500 components",
+      "description": "شركة تكنولوجيا تشمل البحث والإعلانات الرقمية والحوسبة السحابية."
+    },
+    {
+      "ticker": "TSLA",
+      "name": "Tesla, Inc.",
+      "short_name": "Tesla",
+      "weight": 3.46,
+      "sector": "Consumer Discretionary",
+      "yahoo": "https://finance.yahoo.com/quote/TSLA/",
+      "tradingview": "https://www.tradingview.com/symbols/NASDAQ-TSLA/",
+      "brand_color": "#E82127",
+      "logo": "logos/TSLA.svg",
+      "logo_source": "TradingView S&P 500 components",
+      "description": "تصنع السيارات الكهربائية ومنتجات تخزين الطاقة."
+    },
+    {
+      "ticker": "LLY",
+      "name": "Eli Lilly and Company",
+      "short_name": "Eli Lilly",
+      "weight": 3.26,
+      "sector": "Health Care",
+      "yahoo": "https://finance.yahoo.com/quote/LLY/",
+      "tradingview": "https://www.tradingview.com/symbols/NYSE-LLY/",
+      "brand_color": "#ED1D24",
+      "logo": "logos/LLY.svg",
+      "logo_source": "TradingView S&P 500 components",
+      "description": "شركة أدوية تركز على تطوير وتصنيع العلاجات."
+    },
+    {
+      "ticker": "MU",
+      "name": "Micron Technology, Inc.",
+      "short_name": "Micron",
+      "weight": 2.82,
+      "sector": "Semiconductors",
+      "yahoo": "https://finance.yahoo.com/quote/MU/",
+      "tradingview": "https://www.tradingview.com/symbols/NASDAQ-MU/",
+      "brand_color": "#104076",
+      "logo": "logos/MU.svg",
+      "logo_source": "TradingView S&P 500 components",
+      "description": "تصنع رقائق الذاكرة ومنتجات التخزين."
+    },
+    {
+      "ticker": "AMD",
+      "name": "Advanced Micro Devices, Inc.",
+      "short_name": "AMD",
+      "weight": 2.6,
+      "sector": "Semiconductors",
+      "yahoo": "https://finance.yahoo.com/quote/AMD/",
+      "tradingview": "https://www.tradingview.com/symbols/NASDAQ-AMD/",
+      "brand_color": "#1A1E21",
+      "logo": "logos/AMD.svg",
+      "logo_source": "TradingView S&P 500 components",
+      "description": "تصمم معالجات الحواسيب والرسوميات والرقائق."
+    },
+    {
+      "ticker": "V",
+      "name": "Visa Inc.",
+      "short_name": "Visa",
+      "weight": 2.27,
+      "sector": "Financials",
+      "yahoo": "https://finance.yahoo.com/quote/V/",
+      "tradingview": "https://www.tradingview.com/symbols/NYSE-V/",
+      "brand_color": "#22275E",
+      "logo": "logos/V.svg",
+      "logo_source": "TradingView S&P 500 components",
+      "description": "شبكة عالمية لمدفوعات البطاقات والخدمات الرقمية."
+    },
+    {
+      "ticker": "XOM",
+      "name": "Exxon Mobil Corporation",
+      "short_name": "ExxonMobil",
+      "weight": 1.97,
+      "sector": "Energy",
+      "yahoo": "https://finance.yahoo.com/quote/XOM/",
+      "tradingview": "https://www.tradingview.com/symbols/NYSE-XOM/",
+      "brand_color": "#ED1B2D",
+      "logo": "logos/XOM.svg",
+      "logo_source": "TradingView S&P 500 components",
+      "description": "شركة طاقة تعمل في النفط والغاز والمنتجات الكيميائية."
+    },
+    {
+      "ticker": "JNJ",
+      "name": "Johnson & Johnson",
+      "short_name": "Johnson & Johnson",
+      "weight": 1.91,
+      "sector": "Health Care",
+      "yahoo": "https://finance.yahoo.com/quote/JNJ/",
+      "tradingview": "https://www.tradingview.com/symbols/NYSE-JNJ/",
+      "brand_color": "#EB1700",
+      "logo": "logos/JNJ.svg",
+      "logo_source": "TradingView S&P 500 components",
+      "description": "شركة رعاية صحية وأدوية وأجهزة طبية."
+    },
+    {
+      "ticker": "MA",
+      "name": "Mastercard Incorporated",
+      "short_name": "Mastercard",
+      "weight": 1.62,
+      "sector": "Financials",
+      "yahoo": "https://finance.yahoo.com/quote/MA/",
+      "tradingview": "https://www.tradingview.com/symbols/NYSE-MA/",
+      "brand_color": "#EB001B",
+      "logo": "logos/MA.svg",
+      "logo_source": "TradingView S&P 500 components",
+      "description": "شبكة عالمية للمدفوعات والخدمات المالية."
+    },
+    {
+      "ticker": "CSCO",
+      "name": "Cisco Systems, Inc.",
+      "short_name": "Cisco",
+      "weight": 1.61,
+      "sector": "Technology",
+      "yahoo": "https://finance.yahoo.com/quote/CSCO/",
+      "tradingview": "https://www.tradingview.com/symbols/NASDAQ-CSCO/",
+      "brand_color": "#1BA0D7",
+      "logo": "logos/CSCO.svg",
+      "logo_source": "TradingView S&P 500 components",
+      "description": "تطور معدات الشبكات والأمن والاتصالات والبرمجيات."
+    },
+    {
+      "ticker": "ABBV",
+      "name": "AbbVie Inc.",
+      "short_name": "AbbVie",
+      "weight": 1.57,
+      "sector": "Health Care",
+      "yahoo": "https://finance.yahoo.com/quote/ABBV/",
+      "tradingview": "https://www.tradingview.com/symbols/NYSE-ABBV/",
+      "brand_color": "#00003A",
+      "logo": "logos/ABBV.svg",
+      "logo_source": "TradingView S&P 500 components",
+      "description": "شركة أدوية بيولوجية وعلاجات متخصصة."
+    },
+    {
+      "ticker": "PLTR",
+      "name": "Palantir Technologies Inc.",
+      "short_name": "Palantir",
+      "weight": 1.46,
+      "sector": "Technology",
+      "yahoo": "https://finance.yahoo.com/quote/PLTR/",
+      "tradingview": "https://www.tradingview.com/symbols/NASDAQ-PLTR/",
+      "brand_color": "#1A1E21",
+      "logo": "logos/PLTR.svg",
+      "logo_source": "TradingView S&P 500 components",
+      "description": "تطور منصات برمجية لتحليل البيانات والذكاء الاصطناعي."
+    },
+    {
+      "ticker": "PG",
+      "name": "The Procter & Gamble Company",
+      "short_name": "P&G",
+      "weight": 1.26,
+      "sector": "Consumer Staples",
+      "yahoo": "https://finance.yahoo.com/quote/PG/",
+      "tradingview": "https://www.tradingview.com/symbols/NYSE-PG/",
+      "brand_color": "#003CAE",
+      "logo": "logos/PG.svg",
+      "logo_source": "TradingView S&P 500 components",
+      "description": "شركة سلع استهلاكية ومنتجات منزلية وشخصية."
+    },
+    {
+      "ticker": "CVX",
+      "name": "Chevron Corporation",
+      "short_name": "Chevron",
+      "weight": 1.23,
+      "sector": "Energy",
+      "yahoo": "https://finance.yahoo.com/quote/CVX/",
+      "tradingview": "https://www.tradingview.com/symbols/NYSE-CVX/",
+      "brand_color": "#F0F3FA",
+      "logo": "logos/CVX.svg",
+      "logo_source": "TradingView S&P 500 components",
+      "description": "شركة طاقة تعمل في إنتاج النفط والغاز والتكرير."
+    },
+    {
+      "ticker": "KO",
+      "name": "The Coca-Cola Company",
+      "short_name": "Coca-Cola",
+      "weight": 1.12,
+      "sector": "Consumer Staples",
+      "yahoo": "https://finance.yahoo.com/quote/KO/",
+      "tradingview": "https://www.tradingview.com/symbols/NYSE-KO/",
+      "brand_color": "#ED1C24",
+      "logo": "logos/KO.svg",
+      "logo_source": "TradingView S&P 500 components",
+      "description": "شركة مشروبات غير كحولية وعلامات للمشروبات."
+    },
+    {
+      "ticker": "MRK",
+      "name": "Merck & Co., Inc.",
+      "short_name": "Merck",
+      "weight": 1.04,
+      "sector": "Health Care",
+      "yahoo": "https://finance.yahoo.com/quote/MRK/",
+      "tradingview": "https://www.tradingview.com/symbols/NYSE-MRK/",
+      "brand_color": "#009394",
+      "logo": "logos/MRK.svg",
+      "logo_source": "TradingView S&P 500 components",
+      "description": "شركة أدوية ولقاحات وعلاجات صحية."
+    },
+    {
+      "ticker": "HD",
+      "name": "The Home Depot, Inc.",
+      "short_name": "Home Depot",
+      "weight": 1.04,
+      "sector": "Consumer Discretionary",
+      "yahoo": "https://finance.yahoo.com/quote/HD/",
+      "tradingview": "https://www.tradingview.com/symbols/NYSE-HD/",
+      "brand_color": "#F6821F",
+      "logo": "logos/HD.svg",
+      "logo_source": "TradingView S&P 500 components",
+      "description": "تبيع مستلزمات تحسين المنازل ومواد البناء."
+    },
+    {
+      "ticker": "UNH",
+      "name": "UnitedHealth Group Incorporated",
+      "short_name": "UnitedHealth",
+      "weight": 0.97,
+      "sector": "Health Care",
+      "yahoo": "https://finance.yahoo.com/quote/UNH/",
+      "tradingview": "https://www.tradingview.com/symbols/NYSE-UNH/",
+      "brand_color": "#1A4687",
+      "logo": "logos/UNH.svg",
+      "logo_source": "TradingView S&P 500 components",
+      "description": "تعمل في خدمات الرعاية الصحية والتأمين الصحي."
+    },
+    {
+      "ticker": "INTC",
+      "name": "Intel Corporation",
+      "short_name": "Intel",
+      "weight": 0.91,
+      "sector": "Semiconductors",
+      "yahoo": "https://finance.yahoo.com/quote/INTC/",
+      "tradingview": "https://www.tradingview.com/symbols/NASDAQ-INTC/",
+      "brand_color": "#0071C5",
+      "logo": "logos/INTC.svg",
+      "logo_source": "TradingView S&P 500 components",
+      "description": "تصمم وتصنع المعالجات وشرائح أشباه الموصلات."
+    },
+    {
+      "ticker": "RTX",
+      "name": "RTX Corporation",
+      "short_name": "RTX",
+      "weight": 0.85,
+      "sector": "Industrials",
+      "yahoo": "https://finance.yahoo.com/quote/RTX/",
+      "tradingview": "https://www.tradingview.com/symbols/NYSE-RTX/",
+      "brand_color": "#F0F3FA",
+      "logo": "logos/RTX.svg",
+      "logo_source": "TradingView S&P 500 components",
+      "description": "شركة صناعات طيران ودفاع وأنظمة هندسية."
+    },
+    {
+      "ticker": "AMAT",
+      "name": "Applied Materials, Inc.",
+      "short_name": "Applied Materials",
+      "weight": 0.8,
+      "sector": "Semiconductors",
+      "yahoo": "https://finance.yahoo.com/quote/AMAT/",
+      "tradingview": "https://www.tradingview.com/symbols/NASDAQ-AMAT/",
+      "brand_color": "#1D8DC5",
+      "logo": "logos/AMAT.svg",
+      "logo_source": "TradingView S&P 500 components",
+      "description": "تطور معدات تصنيع أشباه الموصلات وشاشات العرض."
+    },
+    {
+      "ticker": "LRCX",
+      "name": "Lam Research Corporation",
+      "short_name": "Lam Research",
+      "weight": 0.76,
+      "sector": "Semiconductors",
+      "yahoo": "https://finance.yahoo.com/quote/LRCX/",
+      "tradingview": "https://www.tradingview.com/symbols/NASDAQ-LRCX/",
+      "brand_color": "#005388",
+      "logo": "logos/LRCX.svg",
+      "logo_source": "TradingView S&P 500 components",
+      "description": "تصنع معدات وتقنيات تصنيع رقائق أشباه الموصلات."
+    },
+    {
+      "ticker": "ORCL",
+      "name": "Oracle Corporation",
+      "short_name": "Oracle",
+      "weight": 0.71,
+      "sector": "Technology",
+      "yahoo": "https://finance.yahoo.com/quote/ORCL/",
+      "tradingview": "https://www.tradingview.com/symbols/NYSE-ORCL/",
+      "brand_color": "#F80000",
+      "logo": "logos/ORCL.svg",
+      "logo_source": "TradingView S&P 500 components",
+      "description": "تقدم قواعد البيانات والبرمجيات المؤسسية والخدمات السحابية."
+    },
+    {
+      "ticker": "CASH",
+      "name": "Cash and Accruals",
+      "short_name": "Cash",
+      "weight": 0.31,
+      "sector": "Cash",
+      "yahoo": "",
+      "tradingview": "",
+      "brand_color": "#64748B",
+      "logo": "",
+      "logo_source": "Lunate",
+      "description": "نقد ومستحقات مدرجة ضمن أصول الصندوق."
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-10-12",
+      "close": 9.41
+    },
+    {
+      "date": "2026-10-13",
+      "close": 9.37
+    },
+    {
+      "date": "2026-10-14",
+      "close": 9.43
+    },
+    {
+      "date": "2026-10-15",
+      "close": 9.21
+    },
+    {
+      "date": "2026-10-16",
+      "close": 9.29
+    },
+    {
+      "date": "2026-10-19",
+      "close": 9.19
+    },
+    {
+      "date": "2026-10-20",
+      "close": 9.22
+    },
+    {
+      "date": "2026-10-21",
+      "close": 9.22
+    },
+    {
+      "date": "2026-10-22",
+      "close": 9.15
+    },
+    {
+      "date": "2026-10-23",
+      "close": 9.12
+    },
+    {
+      "date": "2026-10-26",
+      "close": 9.09
+    },
+    {
+      "date": "2026-10-27",
+      "close": 9.1
+    },
+    {
+      "date": "2026-10-28",
+      "close": 9.18
+    },
+    {
+      "date": "2026-10-29",
+      "close": 9.12
+    },
+    {
+      "date": "2026-10-30",
+      "close": 8.94
+    },
+    {
+      "date": "2026-11-02",
+      "close": 8.9
+    },
+    {
+      "date": "2026-11-03",
+      "close": 8.7
+    },
+    {
+      "date": "2026-11-04",
+      "close": 8.86
+    },
+    {
+      "date": "2026-11-05",
+      "close": 8.94
+    },
+    {
+      "date": "2026-11-06",
+      "close": 8.62
+    },
+    {
+      "date": "2026-11-09",
+      "close": 8.62
+    },
+    {
+      "date": "2026-11-10",
+      "close": 8.78
+    },
+    {
+      "date": "2026-11-11",
+      "close": 8.78
+    },
+    {
+      "date": "2026-11-12",
+      "close": 8.81
+    },
+    {
+      "date": "2026-11-13",
+      "close": 8.8
+    },
+    {
+      "date": "2026-11-16",
+      "close": 8.72
+    },
+    {
+      "date": "2026-11-17",
+      "close": 8.53
+    },
+    {
+      "date": "2026-11-18",
+      "close": 8.59
+    },
+    {
+      "date": "2026-11-19",
+      "close": 8.62
+    },
+    {
+      "date": "2026-11-20",
+      "close": 8.17
+    },
+    {
+      "date": "2026-11-23",
+      "close": 8.13
+    },
+    {
+      "date": "2026-11-24",
+      "close": 8.22
+    },
+    {
+      "date": "2026-11-25",
+      "close": 8.12
+    },
+    {
+      "date": "2026-11-26",
+      "close": 8.21
+    },
+    {
+      "date": "2026-11-27",
+      "close": 8.34
+    },
+    {
+      "date": "2026-11-30",
+      "close": 8.43
+    },
+    {
+      "date": "2026-12-01",
+      "close": 8.53
+    },
+    {
+      "date": "2026-12-04",
+      "close": 8.34
+    },
+    {
+      "date": "2026-12-07",
+      "close": 8.21
+    },
+    {
+      "date": "2026-12-08",
+      "close": 8.22
+    },
+    {
+      "date": "2026-12-09",
+      "close": 8.17
+    },
+    {
+      "date": "2026-12-10",
+      "close": 8.15
+    },
+    {
+      "date": "2026-12-11",
+      "close": 7.96,
+      "open": 8.01,
+      "low": 7.91,
+      "high": 8.01,
+      "volume": 93160
+    },
+    {
+      "date": "2026-12-14",
+      "close": 8.04,
+      "open": 8.07,
+      "low": 8.04,
+      "high": 8.1,
+      "volume": 5027
+    },
+    {
+      "date": "2026-12-15",
+      "close": 7.96,
+      "open": 7.98,
+      "low": 7.96,
+      "high": 7.99,
+      "volume": 20075
+    },
+    {
+      "date": "2026-12-16",
+      "close": 7.87,
+      "open": 7.89,
+      "low": 7.87,
+      "high": 7.89,
+      "volume": 25664
+    },
+    {
+      "date": "2026-12-17",
+      "close": 8.04,
+      "open": 8.0,
+      "low": 8.0,
+      "high": 8.04,
+      "volume": 68015
+    },
+    {
+      "date": "2026-12-18",
+      "close": 8.2,
+      "open": 8.16,
+      "low": 8.16,
+      "high": 8.2,
+      "volume": 46283
+    },
+    {
+      "date": "2026-12-21",
+      "close": 8.44,
+      "open": 8.4,
+      "low": 8.4,
+      "high": 8.46,
+      "volume": 90571
+    },
+    {
+      "date": "2026-12-22",
+      "close": 8.39,
+      "open": 8.42,
+      "low": 8.36,
+      "high": 8.42,
+      "volume": 10261
+    },
+    {
+      "date": "2026-12-23",
+      "close": 8.4,
+      "open": 8.36,
+      "high": 8.4,
+      "low": 8.36,
+      "volume": 3535
+    },
+    {
+      "date": "2026-12-24",
+      "close": 8.49,
+      "open": 8.45,
+      "high": 8.49,
+      "low": 8.45,
+      "volume": 5704
+    }
+  ]
+}

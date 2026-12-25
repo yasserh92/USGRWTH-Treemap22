@@ -1,0 +1,386 @@
+[
+  {
+    "ticker": "AAPL",
+    "mode": "white",
+    "reason": {
+      "reason": "neutral-low-contrast",
+      "hues": [],
+      "contrast": 3.39
+    },
+    "source_colors": 1
+  },
+  {
+    "ticker": "NVDA",
+    "mode": "white",
+    "reason": {
+      "reason": "similar-monochrome",
+      "hues": [
+        81.72972972972973
+      ],
+      "hue_delta": 12.2,
+      "contrast": 1.08
+    },
+    "source_colors": 1
+  },
+  {
+    "ticker": "MSFT",
+    "mode": "original",
+    "reason": {
+      "reason": "multicolor",
+      "hues": [
+        11.515151515151516,
+        82.10526315789473,
+        40.47846889952152,
+        200.09569377990428
+      ],
+      "contrast": null
+    },
+    "source_colors": 4
+  },
+  {
+    "ticker": "AMZN",
+    "mode": "white",
+    "reason": {
+      "reason": "similar-monochrome",
+      "hues": [
+        19.606299212598422
+      ],
+      "hue_delta": 10.8,
+      "contrast": 1.37
+    },
+    "source_colors": 1
+  },
+  {
+    "ticker": "AVGO",
+    "mode": "original",
+    "reason": {
+      "reason": "distinct-monochrome",
+      "hues": [
+        348.3076923076923
+      ],
+      "hue_delta": 62.6,
+      "contrast": 1.23
+    },
+    "source_colors": 1
+  },
+  {
+    "ticker": "GOOGL",
+    "mode": "original",
+    "reason": {
+      "reason": "multicolor",
+      "hues": [
+        4.672131147540986,
+        37.55905511811024,
+        206.3348416289593,
+        167.19101123595507
+      ],
+      "contrast": null
+    },
+    "source_colors": 13
+  },
+  {
+    "ticker": "META",
+    "mode": "white",
+    "reason": {
+      "reason": "similar-monochrome",
+      "hues": [
+        209.3975903614458
+      ],
+      "hue_delta": 4.7,
+      "contrast": 1.17
+    },
+    "source_colors": 1
+  },
+  {
+    "ticker": "GOOG",
+    "mode": "original",
+    "reason": {
+      "reason": "multicolor",
+      "hues": [
+        4.672131147540986,
+        37.55905511811024,
+        206.3348416289593,
+        167.19101123595507
+      ],
+      "contrast": null
+    },
+    "source_colors": 13
+  },
+  {
+    "ticker": "TSLA",
+    "mode": "white",
+    "reason": {
+      "reason": "similar-monochrome",
+      "hues": [
+        358.19095477386935
+      ],
+      "hue_delta": 1.6,
+      "contrast": 1.34
+    },
+    "source_colors": 2
+  },
+  {
+    "ticker": "LLY",
+    "mode": "white",
+    "reason": {
+      "reason": "similar-monochrome",
+      "hues": [
+        350.2173913043478
+      ],
+      "hue_delta": 11.2,
+      "contrast": 1.47
+    },
+    "source_colors": 1
+  },
+  {
+    "ticker": "MU",
+    "mode": "white",
+    "reason": {
+      "reason": "similar-monochrome",
+      "hues": [
+        211.76470588235296
+      ],
+      "hue_delta": 28.0,
+      "contrast": 3.28
+    },
+    "source_colors": 3
+  },
+  {
+    "ticker": "AMD",
+    "mode": "white",
+    "reason": {
+      "reason": "neutral-low-contrast",
+      "hues": [],
+      "contrast": 3.94
+    },
+    "source_colors": 1
+  },
+  {
+    "ticker": "V",
+    "mode": "white",
+    "reason": {
+      "reason": "similar-monochrome",
+      "hues": [
+        236.55172413793105
+      ],
+      "hue_delta": 20.1,
+      "contrast": 1.91
+    },
+    "source_colors": 1
+  },
+  {
+    "ticker": "XOM",
+    "mode": "white",
+    "reason": {
+      "reason": "similar-monochrome",
+      "hues": [
+        354.85714285714283
+      ],
+      "hue_delta": 2.0,
+      "contrast": 1.59
+    },
+    "source_colors": 1
+  },
+  {
+    "ticker": "JNJ",
+    "mode": "original",
+    "reason": {
+      "reason": "distinct-monochrome",
+      "hues": [
+        350.2173913043478
+      ],
+      "hue_delta": 132.3,
+      "contrast": 2.21
+    },
+    "source_colors": 2
+  },
+  {
+    "ticker": "MA",
+    "mode": "original",
+    "reason": {
+      "reason": "multicolor",
+      "hues": [
+        353.1063829787234,
+        35.72727272727273
+      ],
+      "contrast": null
+    },
+    "source_colors": 3
+  },
+  {
+    "ticker": "CSCO",
+    "mode": "white",
+    "reason": {
+      "reason": "similar-monochrome",
+      "hues": [
+        197.55319148936172
+      ],
+      "hue_delta": 1.5,
+      "contrast": 1.01
+    },
+    "source_colors": 2
+  },
+  {
+    "ticker": "ABBV",
+    "mode": "white",
+    "reason": {
+      "reason": "similar-monochrome",
+      "hues": [
+        240.0
+      ],
+      "hue_delta": 30.6,
+      "contrast": 2.02
+    },
+    "source_colors": 1
+  },
+  {
+    "ticker": "PLTR",
+    "mode": "white",
+    "reason": {
+      "reason": "neutral-low-contrast",
+      "hues": [],
+      "contrast": 1.17
+    },
+    "source_colors": 1
+  },
+  {
+    "ticker": "PG",
+    "mode": "white",
+    "reason": {
+      "reason": "similar-monochrome",
+      "hues": [
+        219.3103448275862
+      ],
+      "hue_delta": 8.0,
+      "contrast": 1.9
+    },
+    "source_colors": 3
+  },
+  {
+    "ticker": "CVX",
+    "mode": "original",
+    "reason": {
+      "reason": "multicolor",
+      "hues": [
+        342.32876712328766,
+        205.4237288135593
+      ],
+      "contrast": null
+    },
+    "source_colors": 4
+  },
+  {
+    "ticker": "KO",
+    "mode": "white",
+    "reason": {
+      "reason": "similar-monochrome",
+      "hues": [
+        355.82089552238807
+      ],
+      "hue_delta": 0.6,
+      "contrast": 1.01
+    },
+    "source_colors": 1
+  },
+  {
+    "ticker": "MRK",
+    "mode": "white",
+    "reason": {
+      "reason": "similar-monochrome",
+      "hues": [
+        180.40540540540542
+      ],
+      "hue_delta": 32.0,
+      "contrast": 2.15
+    },
+    "source_colors": 1
+  },
+  {
+    "ticker": "HD",
+    "mode": "white",
+    "reason": {
+      "reason": "similar-monochrome",
+      "hues": [
+        27.627906976744182
+      ],
+      "hue_delta": 3.7,
+      "contrast": 1.13
+    },
+    "source_colors": 4
+  },
+  {
+    "ticker": "UNH",
+    "mode": "original",
+    "reason": {
+      "reason": "multicolor",
+      "hues": [
+        215.77981651376146,
+        40.86956521739129
+      ],
+      "contrast": null
+    },
+    "source_colors": 10
+  },
+  {
+    "ticker": "INTC",
+    "mode": "white",
+    "reason": {
+      "reason": "similar-monochrome",
+      "hues": [
+        205.58375634517768
+      ],
+      "hue_delta": 9.5,
+      "contrast": 1.17
+    },
+    "source_colors": 1
+  },
+  {
+    "ticker": "RTX",
+    "mode": "white",
+    "reason": {
+      "reason": "neutral-low-contrast",
+      "hues": [],
+      "contrast": 1.23
+    },
+    "source_colors": 1
+  },
+  {
+    "ticker": "AMAT",
+    "mode": "white",
+    "reason": {
+      "reason": "similar-monochrome",
+      "hues": [
+        199.99999999999997
+      ],
+      "hue_delta": 13.6,
+      "contrast": 1.04
+    },
+    "source_colors": 1
+  },
+  {
+    "ticker": "LRCX",
+    "mode": "original",
+    "reason": {
+      "reason": "distinct-monochrome",
+      "hues": [
+        203.38235294117646
+      ],
+      "hue_delta": 62.9,
+      "contrast": 1.16
+    },
+    "source_colors": 1
+  },
+  {
+    "ticker": "ORCL",
+    "mode": "white",
+    "reason": {
+      "reason": "similar-monochrome",
+      "hues": [
+        0.0
+      ],
+      "hue_delta": 4.7,
+      "contrast": 1.23
+    },
+    "source_colors": 1
+  }
+]
