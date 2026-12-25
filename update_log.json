@@ -1,5 +1,5 @@
 {
-  "attempted_at": "2026-12-25T12:53:48Z",
+  "attempted_at": "2026-12-25T13:47:21Z",
   "holdings_source": null,
   "holdings_count": 0,
   "history_source": null,
@@ -14,21 +14,21 @@
   "skipped_sources": [
     {
       "source": "Yahoo Finance",
-      "reason": "previous Yahoo symbols all returned HTTP 404; retry deferred for 65.9 more hours"
+      "reason": "previous Yahoo symbols all returned HTTP 404; retry deferred for 65.0 more hours"
     },
     {
       "source": "StockAnalysis",
-      "reason": "previous StockAnalysis request was blocked by its security challenge; retry deferred for 17.9 more hours"
+      "reason": "previous StockAnalysis request was blocked by its security challenge; retry deferred for 17.0 more hours"
     },
     {
       "source": "MarketScreener",
-      "reason": "previous MarketScreener request was access denied; retry deferred for 17.9 more hours"
+      "reason": "previous MarketScreener request was access denied; retry deferred for 17.0 more hours"
     }
   ],
   "phase_seconds": {
-    "lunate": 7.53,
-    "adx": 2.2,
-    "total": 9.73
+    "lunate": 3.83,
+    "adx": 2.25,
+    "total": 6.08
   },
   "lunate_diagnostics": {
     "json_payloads": 2,
@@ -85,7 +85,7 @@
   "last_available_holdings_date": "2026-12-18",
   "last_available_price_date": "2026-12-24",
   "last_available_price": 8.49,
-  "last_checked_at": "2026-12-25T12:53:58Z",
+  "last_checked_at": "2026-12-25T13:47:28Z",
   "update_status": "live-partial",
-  "finished_at": "2026-12-25T12:53:58Z"
+  "finished_at": "2026-12-25T13:47:28Z"
 }

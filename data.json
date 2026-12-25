@@ -15,7 +15,7 @@
     "last_price_change_pct": 1.07,
     "last_price_currency": "AED",
     "updated_at": "2026-12-25T07:05:00Z",
-    "last_attempt_at": "2026-12-25T12:53:58Z",
+    "last_attempt_at": "2026-12-25T13:47:28Z",
     "update_status": "live-partial",
     "update_message": "تحديث جزئي: تعذر التحقق من أوزان Lunate الكاملة؛ احتُفظ بالأوزان المحفوظة؛ لم يصل مصدر إلى 20 جلسة تاريخية جديدة؛ أضيفت الأسعار الحديثة كمكمل فقط إن توفرت.",
     "holdings_count": 30,
@@ -34,7 +34,7 @@
     "last_verified_at": "2026-12-25T07:05:00Z",
     "content_updated_at": "2026-12-25T07:05:00Z",
     "last_market_data_note": "آخر إغلاق منشور أمكن التحقق منه هو جلسة 24 ديسمبر 2026 بسعر 8.490 AED وبتغير +1.07%. تاريخ 25 ديسمبر هو تاريخ تحقق من المصادر وليس تاريخ تداول. أحدث لقطة أوزان رسمية من Lunate بتاريخ 18 ديسمبر 2026.",
-    "last_checked_at": "2026-12-25T12:53:58Z",
+    "last_checked_at": "2026-12-25T13:47:28Z",
     "verification_sources": {
       "holdings": "https://etfs.lunate.com/en/etf-detail/USGRWTH?section=holdings",
       "quote": "https://www.marketscreener.com/quote/etf/LUNATE-S-P-US-SHARIAH-GRO-167331036/quotes/",
