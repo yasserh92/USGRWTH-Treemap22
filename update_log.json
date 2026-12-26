@@ -1,34 +1,27 @@
 {
-  "attempted_at": "2026-12-25T13:47:21Z",
+  "attempted_at": "2026-12-26T11:26:10Z",
   "holdings_source": null,
   "holdings_count": 0,
-  "history_source": null,
-  "history_count": 0,
+  "history_source": "StockAnalysis / S&P Global Market Intelligence",
+  "history_count": 50,
   "logos_downloaded": 0,
   "errors": [
     "Lunate holdings failed validation: count=0, total=0.00%",
     "Cached holdings retained. An incomplete, older, or undated holdings snapshot is never allowed to replace the saved basket.",
-    "ADX official recent-trades table returned no usable dated prices.",
-    "No usable dated prices were returned; existing history preserved."
+    "ADX official recent-trades table returned no usable dated prices."
   ],
   "skipped_sources": [
     {
       "source": "Yahoo Finance",
-      "reason": "previous Yahoo symbols all returned HTTP 404; retry deferred for 65.0 more hours"
-    },
-    {
-      "source": "StockAnalysis",
-      "reason": "previous StockAnalysis request was blocked by its security challenge; retry deferred for 17.0 more hours"
-    },
-    {
-      "source": "MarketScreener",
-      "reason": "previous MarketScreener request was access denied; retry deferred for 17.0 more hours"
+      "reason": "previous Yahoo symbols all returned HTTP 404; retry deferred for 43.4 more hours"
     }
   ],
   "phase_seconds": {
-    "lunate": 3.83,
-    "adx": 2.25,
-    "total": 6.08
+    "lunate": 4.0,
+    "stockanalysis": 3.88,
+    "marketscreener": 0.54,
+    "adx": 1.77,
+    "total": 10.19
   },
   "lunate_diagnostics": {
     "json_payloads": 2,
@@ -70,9 +63,9 @@
   ],
   "yahoo_failure_at": "2026-12-25T06:49:38Z",
   "stockanalysis_diagnostics": [
-    "page 1: 0 dated rows (DOM=0, method=body-text); title='Just a moment...'; hint='stockanalysis.com Performing security verification This website uses a security service to protect against malicious bots. This page is disp'"
+    "page 1: 50 dated rows (DOM=50, method=table); title='ADX:USGRWTH Historical Stock Price Data'; hint='Skip to main content / Ask AI Help Log In Sign Up Home Watchlist Stocks IPOs ETFs Analysts News Trending Private Companies Technical Chart F'",
+    "page 2: 50 dated rows (DOM=50, method=table); title='ADX:USGRWTH Historical Stock Price Data'; hint='Skip to main content / Ask AI Help Log In Sign Up Home Watchlist Stocks IPOs ETFs Analysts News Trending Private Companies Technical Chart F'"
   ],
-  "stockanalysis_failure_at": "2026-12-25T06:49:38Z",
   "marketscreener_quotes_diagnostics": {
     "title": "Access Denied",
     "table_rows": 0,
@@ -80,12 +73,21 @@
     "prices_found": 0,
     "access_state": "public-page"
   },
-  "marketscreener_failure_at": "2026-12-25T06:49:38Z",
   "adx_recent_trades_count": 0,
+  "history_full_sources": [
+    "StockAnalysis / S&P Global Market Intelligence"
+  ],
+  "history_recent_sources": [],
+  "latest_price_source": "StockAnalysis / S&P Global Market Intelligence",
+  "latest_price_date": "2026-12-25",
+  "latest_price": 8.53,
+  "history_unique_new_dates": 50,
+  "history_series_source_count": 1,
   "last_available_holdings_date": "2026-12-18",
-  "last_available_price_date": "2026-12-24",
-  "last_available_price": 8.49,
-  "last_checked_at": "2026-12-25T13:47:28Z",
+  "last_available_price_date": "2026-12-25",
+  "last_available_price": 8.53,
+  "last_checked_at": "2026-12-26T11:26:21Z",
   "update_status": "live-partial",
-  "finished_at": "2026-12-25T13:47:28Z"
+  "finished_at": "2026-12-26T11:26:21Z",
+  "marketscreener_failure_at": "2026-12-26T11:26:21Z"
 }
