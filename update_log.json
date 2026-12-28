@@ -1,5 +1,5 @@
 {
-  "attempted_at": "2026-12-27T11:35:28Z",
+  "attempted_at": "2026-12-28T13:53:27Z",
   "holdings_source": null,
   "holdings_count": 0,
   "history_source": "StockAnalysis / S&P Global Market Intelligence",
@@ -10,43 +10,34 @@
     "Cached holdings retained. An incomplete, older, or undated holdings snapshot is never allowed to replace the saved basket.",
     "ADX official recent-trades table returned no usable dated prices."
   ],
-  "skipped_sources": [
-    {
-      "source": "Yahoo Finance",
-      "reason": "previous Yahoo symbols all returned HTTP 404; retry deferred for 19.2 more hours"
-    }
-  ],
+  "skipped_sources": [],
   "phase_seconds": {
-    "lunate": 4.12,
-    "stockanalysis": 3.79,
-    "marketscreener": 0.47,
-    "adx": 1.59,
-    "total": 9.97
+    "lunate": 5.76,
+    "yahoo": 0.21,
+    "stockanalysis": 3.82,
+    "marketscreener": 0.51,
+    "adx": 2.05,
+    "total": 12.35
   },
   "lunate_diagnostics": {
-    "json_payloads": 2,
+    "json_payloads": 1,
     "json_tickers": [],
     "text_tickers": [],
     "dom_tickers": [],
-    "dom_rows": 15,
-    "body_chars": 26645,
+    "dom_rows": 7,
+    "body_chars": 25822,
     "page_title": "Lunate S&P US Shariah Growth ETF – Accumulating (USGRWTH)",
-    "resource_candidates": 150,
-    "show_more_controls_clicked": 0,
+    "resource_candidates": 42,
+    "show_more_controls_clicked": 2,
     "selected_parse_source": "DOM",
     "dom_row_samples": [
       "Period 1M 3M YTD 1 Year 3 Years 5 Years 7 Years Since Inception**",
       "Fund",
       "Index",
       "Holdings",
-      "Fund Name Ticker 2024 2025",
-      "Lunate S&P UAE Shariah ETF – Inc.CHAESHIN1.66%1.58%",
-      "Lunate S&P UAE Shariah ETF – Acc.UAEA1.66%1.58%",
-      "Lunate S&P KSA Shariah ETF - Inc.SAUDIA1.09%0.43%",
-      "Lunate S&P Kuwait Shariah ETF – Inc.KWTI0.14%0.30%",
-      "Lunate S&P Turkey Shariah ETF - Inc.TURKI6.39%6.88%",
-      "Lunate S&P US Shariah Growth ETF - Acc. USGRWTH 2.19% 2.70%",
-      "Lunate S&P US Shariah Value ETF - Inc.USVALUE0.71%1.16%"
+      "Maturity Breakdown",
+      "Fund Name Ticker",
+      "Investing in ETFs is Easy"
     ]
   },
   "logos_skipped_cached": 30,
@@ -61,7 +52,6 @@
     "CHUSSHG.AE: HTTP 404",
     "USGRWTH: HTTP 404"
   ],
-  "yahoo_failure_at": "2026-12-25T06:49:38Z",
   "stockanalysis_diagnostics": [
     "page 1: 50 dated rows (DOM=50, method=table); title='ADX:USGRWTH Historical Stock Price Data'; hint='Skip to main content / Ask AI Help Log In Sign Up Home Watchlist Stocks IPOs ETFs Analysts News Trending Private Companies Technical Chart F'",
     "page 2: 50 dated rows (DOM=50, method=table); title='ADX:USGRWTH Historical Stock Price Data'; hint='Skip to main content / Ask AI Help Log In Sign Up Home Watchlist Stocks IPOs ETFs Analysts News Trending Private Companies Technical Chart F'"
@@ -79,15 +69,16 @@
   ],
   "history_recent_sources": [],
   "latest_price_source": "StockAnalysis / S&P Global Market Intelligence",
-  "latest_price_date": "2026-12-25",
-  "latest_price": 8.53,
+  "latest_price_date": "2026-12-28",
+  "latest_price": 8.46,
   "history_unique_new_dates": 50,
   "history_series_source_count": 1,
   "last_available_holdings_date": "2026-12-18",
-  "last_available_price_date": "2026-12-25",
-  "last_available_price": 8.53,
-  "last_checked_at": "2026-12-27T11:35:39Z",
+  "last_available_price_date": "2026-12-28",
+  "last_available_price": 8.46,
+  "last_checked_at": "2026-12-28T13:53:40Z",
   "update_status": "live-partial",
-  "finished_at": "2026-12-27T11:35:39Z",
-  "marketscreener_failure_at": "2026-12-27T11:35:39Z"
+  "finished_at": "2026-12-28T13:53:40Z",
+  "yahoo_failure_at": "2026-12-28T13:53:40Z",
+  "marketscreener_failure_at": "2026-12-28T13:53:40Z"
 }
