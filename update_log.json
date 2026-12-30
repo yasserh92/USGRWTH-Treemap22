@@ -1,5 +1,5 @@
 {
-  "attempted_at": "2026-12-29T13:17:54Z",
+  "attempted_at": "2026-12-30T12:33:06Z",
   "holdings_source": null,
   "holdings_count": 0,
   "history_source": "StockAnalysis / S&P Global Market Intelligence",
@@ -13,18 +13,15 @@
   "skipped_sources": [
     {
       "source": "Yahoo Finance",
-      "reason": "previous Yahoo symbols all returned HTTP 404; retry deferred for 48.6 more hours"
-    },
-    {
-      "source": "MarketScreener",
-      "reason": "previous MarketScreener request was access denied; retry deferred for 0.6 more hours"
+      "reason": "previous Yahoo symbols all returned HTTP 404; retry deferred for 25.3 more hours"
     }
   ],
   "phase_seconds": {
-    "lunate": 3.96,
-    "stockanalysis": 3.82,
-    "adx": 1.83,
-    "total": 9.61
+    "lunate": 4.08,
+    "stockanalysis": 3.81,
+    "marketscreener": 0.52,
+    "adx": 2.74,
+    "total": 11.15
   },
   "lunate_diagnostics": {
     "json_payloads": 2,
@@ -76,21 +73,21 @@
     "prices_found": 0,
     "access_state": "public-page"
   },
-  "marketscreener_failure_at": "2026-12-28T13:53:40Z",
   "adx_recent_trades_count": 0,
   "history_full_sources": [
     "StockAnalysis / S&P Global Market Intelligence"
   ],
   "history_recent_sources": [],
   "latest_price_source": "StockAnalysis / S&P Global Market Intelligence",
-  "latest_price_date": "2026-12-28",
-  "latest_price": 8.46,
+  "latest_price_date": "2026-12-29",
+  "latest_price": 8.53,
   "history_unique_new_dates": 50,
   "history_series_source_count": 1,
   "last_available_holdings_date": "2026-12-18",
-  "last_available_price_date": "2026-12-28",
-  "last_available_price": 8.46,
-  "last_checked_at": "2026-12-29T13:18:04Z",
+  "last_available_price_date": "2026-12-29",
+  "last_available_price": 8.53,
+  "last_checked_at": "2026-12-30T12:33:18Z",
   "update_status": "live-partial",
-  "finished_at": "2026-12-29T13:18:04Z"
+  "finished_at": "2026-12-30T12:33:18Z",
+  "marketscreener_failure_at": "2026-12-30T12:33:18Z"
 }
